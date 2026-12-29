@@ -1,0 +1,37 @@
+# Build and Release Folders
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
+
+# Other files and folders
+.settings/
+
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
+.env
+.env.*
+!.env.example
+
+
+
+# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
+# should NOT be excluded as they contain compiler settings and other important
+# information for Eclipse / Flash Builder.
+
+
+/agent.png
+/.langgraph_api/
+**/.langgraph_api/
+/.idea/
+/logs/
+/base/app.log
+/dev.log
+/test_output.txt
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+.pytest_cache/

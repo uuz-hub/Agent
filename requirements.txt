@@ -1,0 +1,11 @@
+langchain==1.5.2
+langchain-core==1.8.4
+langchain-openai==1.8.3
+python-dotenv==1.2.2
+deepagents==0.7.41
+minio==7.2.20
+markitdown[all]==0.1.9
+pypandoc==1.17
+mcp==1.30.0
+langchain-mcp-adapters==0.3.2
+fastapi==0.138.0
